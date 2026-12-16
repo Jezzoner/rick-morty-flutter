@@ -54,7 +54,7 @@ class DetailScreen extends StatelessWidget {
                 padding: const EdgeInsets.all(16),
                 child: Column(
                   children: [
-                    _infoRow(Icons.favorite_pulse, 'Estado', character.status),
+                    _infoRow(Icons.monitor_heart, 'Estado', character.status),
                     const Divider(),
                     _infoRow(Icons.biotech, 'Especie', character.species),
                     const Divider(),
