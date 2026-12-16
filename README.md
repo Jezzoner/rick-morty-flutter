@@ -19,11 +19,11 @@ Aplicación móvil multiplataforma desarrollada en **Flutter** que consume de fo
 
 | Pantalla Principal (Modo Claro) | Detalle de Personaje y Favorito | Búsqueda Validada |
 | :---: | :---: | :---: |
-| ![Inicio](screenshots/01_home.png) | ![Detalle](screenshots/02_detail.png) | ![Búsqueda](screenshots/03_search_validation.png) |
+| ![Inicio](screenshots/01_home.png) | ![Detalle](screenshots/02_detail-1.png) | ![Búsqueda](screenshots/03_search_validation.png) |
 
 | Modo Oscuro Persistente | Manejo de Errores y Reintento | Invitaciones de Colaboración |
 | :---: | :---: | :---: |
-| ![Modo Oscuro](screenshots/04_dark_mode.png) | ![Error](screenshots/05_error_state.png) | ![Colaboradores](screenshots/06_collaborators.png) |
+| ![Modo Oscuro](screenshots/04_dark_mode-1.png) | ![Error](screenshots/05_error_state.png) | ![Colaboradores](screenshots/06_collaborators.png) |
 
 ---
 
