@@ -33,5 +33,24 @@ void main() {
       expect(character.name, 'Desconocido');
       expect(character.originName, 'Origen desconocido');
     });
+    test('toJson serializes Character back to Map correctly', () {
+      const character = Character(
+        id: 2,
+        name: 'Morty Smith',
+        status: 'Alive',
+        species: 'Human',
+        type: 'Estándar',
+        gender: 'Male',
+        originName: 'unknown',
+        locationName: 'Citadel of Ricks',
+        image: 'https://rickandmortyapi.com/api/character/avatar/2.jpeg',
+        episodeCount: 51,
+      );
+
+      final map = character.toJson();
+      expect(map['id'], 2);
+      expect(map['name'], 'Morty Smith');
+      expect(map['origin']['name'], 'unknown');
+    });
   });
 }
