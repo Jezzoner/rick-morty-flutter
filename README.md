@@ -54,5 +54,5 @@ Aplicación móvil multiplataforma desarrollada en **Flutter** que consume de fo
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/Jezzoner/rick-morty-flutter.git](https://github.com/Jezzoner/rick-morty-flutter.git)
+   git clone https://github.com/Jezzoner/rick-morty-flutter.git
    cd rick-morty-flutter
